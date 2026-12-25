@@ -31,5 +31,5 @@
 
 ## 许可证与贡献
 
-- 许可证：本仓库未声明开源许可证；引用、分发或再发布前先与维护者确认。
+- 许可证：MITNC-1.1（MIT + No Capture License），见仓库根 `LICENSE`。
 - 通过 GitHub Issues / Pull Request 提交，保持单个 PR 聚焦。
